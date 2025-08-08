@@ -1,1 +1,4 @@
+
 archivo inicial del repositorio
+
+se modifica en otra rama llamada rama
