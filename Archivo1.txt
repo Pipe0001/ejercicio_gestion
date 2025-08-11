@@ -2,4 +2,8 @@
 archivo inicial del repositorio
 
 se modifica en otra rama llamada rama
+<<<<<<< HEAD
 se agrega nuevo cambio
+=======
+se agrega una linea nueva en rama
+>>>>>>> rama
